@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Mentor | Recipe page</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Link to Tailwind CSS (compiled output file) -->
+    <link rel="stylesheet" href="./dist/output.css" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+  </head>
+
+  <body class="bg-rose-50  min-h-screen flex items-center justify-center">
+    <main
+      class="bg-white max-w-2xl mx-auto p-8 rounded-2xl shadow-lg space-y-6"
+    > <img src="./assets/images/image-omelette.jpeg" class="rounded-l" alt="Omelette">
+      <h1 class="text-3xl font-bold text-gray-900">
+        Simple Omelette Recipe
+      </h1>
+
+      <p class="text-gray-700">
+        An easy and quick dish, perfect for any meal. This classic omelette
+        combines beaten eggs cooked to perfection, optionally filled with your
+        choice of cheese, vegetables, or meats.     
+      </p>
+
+      <section class="bg-rose-50 p-4 rounded-xl">
+        <h2 class="text-lg font-semibold text-rose-800 mb-2">
+          Preparation time
+        </h2>
+        <ul class="list-disc list-inside text-gray-700 space-y-1">
+          <li><strong>Total:</strong> Approximately 10 minutes</li>
+          <li><strong>Preparation:</strong> 5 minutes</li>
+          <li><strong>Cooking:</strong> 5 minutes</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-semibold text-amber-800 mb-3">Ingredients</h2>
+        <ul class="list-disc list-inside text-gray-700 space-y-1">
+          <li>2-3 large eggs</li>
+          <li>Salt, to taste</li>
+          <li>Pepper, to taste</li>
+          <li>1 tablespoon of butter or oil</li>
+          <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-semibold text-amber-800 mb-3">Instructions</h2>
+        <ol class="list-decimal list-inside text-gray-700 space-y-2">
+          <li>
+            <strong>Beat the eggs:</strong> In a bowl, beat the eggs with a
+            pinch of salt and pepper until well mixed. You can add a tablespoon
+            of water or milk for a fluffier texture.
+          </li>
+          <li>
+            <strong>Heat the pan:</strong> Place a non-stick frying pan over
+            medium heat and add butter or oil.
+          </li>
+          <li>
+            <strong>Cook the omelette:</strong> Once the butter is melted and
+            bubbling, pour in the eggs. Tilt the pan to ensure the eggs evenly
+            coat the surface.
+          </li>
+          <li>
+            <strong>Add fillings (optional):</strong> When the eggs begin to set
+            but are still slightly runny in the middle, sprinkle your chosen
+            fillings over one half of the omelette.
+          </li>
+          <li>
+            <strong>Fold and serve:</strong> Carefully lift one edge and fold it
+            over the fillings. Cook another minute, then slide onto a plate.
+          </li>
+          <li><strong>Enjoy:</strong> Serve hot, with extra salt and pepper.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-semibold text-amber-800 mb-3">Nutrition</h2>
+        <p class="text-gray-700 mb-2">
+          The table below shows nutritional values per serving without additional fillings.
+        </p>
+        <div class="grid grid-cols-2 text-gray-700 gap-y-2 gap-x-2">
+          <span>Calories</span><span class="font-semibold text-amber-800">277kcal</span>
+          <span>Carbs</span><span class="font-semibold text-amber-800">0g</span>
+          <span>Protein</span><span class="font-semibold text-amber-800">20g</span>
+          <span>Fat</span><span class="font-semibold text-amber-800">22g</span>
+        </div>
+      </section>
+
+      <footer class="text-center text-xs text-gray-500 mt-6">
+        Challenge by
+        <a
+          href="https://www.frontendmentor.io?ref=challenge"
+          target="_blank"
+          class="text-blue-600"
+          >Frontend Mentor</a
+        >.
+        Coded by <a href="#" class="text-blue-600">Devanshu Mishra</a>.
+      </footer>
+    </main>
+  </body>
+</html>
